@@ -17,7 +17,7 @@ interface ProductoDTO {
 const ProductoCard: React.FC<ProductoCardProps> = ({ producto }) => {
   const [openDetalle, setOpenDetalle] = useState(false);
 
-  const imageSrc = `/Productos/imagenes/${producto.idProducto}.jpg`;
+  const imageSrc = `${process.env.PUBLIC_URL}/Productos/imagenes/${producto.idProducto}.jpg`;
 
   return (
     <>
@@ -34,10 +34,11 @@ const ProductoCard: React.FC<ProductoCardProps> = ({ producto }) => {
         <CardMedia
           component="img"
           height="140"
+          sx={{ objectFit: "contain", bgcolor: "#fff" }}
           src={imageSrc}
           alt={producto.nombre}
           onError={(e: React.SyntheticEvent<HTMLImageElement, Event>) => {
-            e.currentTarget.src = "/Productos/imagenes/placeholder.jpg";
+            e.currentTarget.src = `${process.env.PUBLIC_URL}/Productos/imagenes/placeholder.jpg`;
           }}
         />
         <CardContent>

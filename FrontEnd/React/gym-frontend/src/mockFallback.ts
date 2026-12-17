@@ -117,45 +117,45 @@ const cantidadInscriptosDB = [
 const productosDB = [
   {
     idProducto: 1,
-    nombre: "Agua Mineral 500ml",
-    descripcion: "Botella de agua mineral sin gas",
-    precio: 900,
-    stock: 85,
+    nombre: "Toalla Inteligente Deportiva",
+    descripcion: "Toalla de secado rápido para entrenar al aire libre",
+    precio: 6500,
+    stock: 38,
   },
   {
     idProducto: 2,
-    nombre: "Bebida Isotónica Powerade 500ml",
-    descripcion: "Bebida hidratante sabor frutos tropicales",
-    precio: 1800,
-    stock: 42,
+    nombre: "Botella Deportiva 750ml",
+    descripcion: "Botella con pico retráctil, libre de BPA",
+    precio: 14500,
+    stock: 24,
   },
   {
     idProducto: 3,
-    nombre: "Proteína Whey 1kg",
-    descripcion: "Suplemento proteico concentrado sabor vainilla",
+    nombre: "Guantes de Boxeo",
+    descripcion: "Guantes de entrenamiento con cierre de velcro",
+    precio: 38000,
+    stock: 9,
+  },
+  {
+    idProducto: 4,
+    nombre: "Banda Elástica de Resistencia",
+    descripcion: "Banda de látex para dominadas y movilidad",
+    precio: 12000,
+    stock: 17,
+  },
+  {
+    idProducto: 5,
+    nombre: "Proteína Whey 910g",
+    descripcion: "Suplemento proteico sabor chocolate",
     precio: 34500,
     stock: 14,
   },
   {
-    idProducto: 4,
-    nombre: "Creatina Monohidrato 300g",
-    descripcion: "Creatina micronizada pura 60 servicios",
-    precio: 26000,
-    stock: 19,
-  },
-  {
-    idProducto: 5,
+    idProducto: 6,
     nombre: "Barra Proteica",
-    descripcion: "Barra energética con 15g de proteína",
+    descripcion: "Barra energética con proteínas sabor banana",
     precio: 2400,
     stock: 60,
-  },
-  {
-    idProducto: 6,
-    nombre: "Straps de Levantamiento",
-    descripcion: "Correas de algodón reforzado para peso muerto y remos",
-    precio: 12000,
-    stock: 11,
   },
 ];
 
@@ -281,11 +281,11 @@ axios.interceptors.response.use(
       data = productosDB;
     } else if (url.includes("/api/Producto/vendidos")) {
       data = [
-        { idProducto: 1, descripcion: "Agua Mineral 500ml", cantidadVendida: 64 },
-        { idProducto: 2, descripcion: "Bebida Isotónica Powerade 500ml", cantidadVendida: 39 },
-        { idProducto: 5, descripcion: "Barra Proteica", cantidadVendida: 31 },
-        { idProducto: 3, descripcion: "Proteína Whey 1kg", cantidadVendida: 12 },
-        { idProducto: 4, descripcion: "Creatina Monohidrato 300g", cantidadVendida: 9 },
+        { idProducto: 6, descripcion: "Barra Proteica", cantidadVendida: 64 },
+        { idProducto: 1, descripcion: "Toalla Inteligente Deportiva", cantidadVendida: 39 },
+        { idProducto: 2, descripcion: "Botella Deportiva 750ml", cantidadVendida: 31 },
+        { idProducto: 5, descripcion: "Proteína Whey 910g", cantidadVendida: 12 },
+        { idProducto: 4, descripcion: "Banda Elástica de Resistencia", cantidadVendida: 9 },
       ];
     } else if (url.includes("/api/Producto/ventas-por-dia")) {
       data = {

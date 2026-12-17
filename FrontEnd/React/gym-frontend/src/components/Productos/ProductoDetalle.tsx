@@ -187,8 +187,8 @@ const ProductoDetalle: React.FC<ProductoDetalleProps> = ({ open, onClose, produc
               component="img"
               src={
                 !imageError
-                  ? `/Productos/imagenes/${producto.idProducto}.jpg`
-                  : `/Productos/imagenes/default.jpg`
+                  ? `${process.env.PUBLIC_URL}/Productos/imagenes/${producto.idProducto}.jpg`
+                  : `${process.env.PUBLIC_URL}/Productos/imagenes/placeholder.jpg`
               }
               alt={producto.nombre}
               onError={() => setImageError(true)}

@@ -5,6 +5,9 @@ import SportsSoccerIcon from '@mui/icons-material/SportsSoccer';
 import FitnessCenterIcon from '@mui/icons-material/FitnessCenter';
 import PoolIcon from '@mui/icons-material/Pool';
 import SelfImprovementIcon from '@mui/icons-material/SelfImprovement';
+import SportsMmaIcon from '@mui/icons-material/SportsMma';
+import DirectionsBikeIcon from '@mui/icons-material/DirectionsBike';
+import SportsGymnasticsIcon from '@mui/icons-material/SportsGymnastics';
 
 interface ServicioCardProps {
   nombre: string;
@@ -17,10 +20,13 @@ const ServicioCard: React.FC<ServicioCardProps> = ({ nombre, onClick }) => {
     'Musculación': <FitnessCenterIcon sx={{ fontSize: 80, color: '#1976d2' }} />,
     'Natación': <PoolIcon sx={{ fontSize: 80, color: '#1976d2' }} />,
     'Yoga': <SelfImprovementIcon sx={{ fontSize: 80, color: '#1976d2' }} />,
-    // Agrega más servicios si es necesario
+    'CrossFit': <SportsGymnasticsIcon sx={{ fontSize: 80, color: '#1976d2' }} />,
+    'Spinning': <DirectionsBikeIcon sx={{ fontSize: 80, color: '#1976d2' }} />,
+    'Boxeo': <SportsMmaIcon sx={{ fontSize: 80, color: '#1976d2' }} />,
   };
 
-  const icon = iconMap[nombre] || <FitnessCenterIcon sx={{ fontSize: 80, color: '#1976d2' }} />;
+  const clave = Object.keys(iconMap).find((k) => nombre.includes(k));
+  const icon = (clave && iconMap[clave]) || <FitnessCenterIcon sx={{ fontSize: 80, color: '#1976d2' }} />;
 
   return (
     <Paper
