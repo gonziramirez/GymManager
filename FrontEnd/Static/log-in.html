@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Log In</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style/style-login.css">
+    <link rel="icon" href="./resourses/logo.svg">
+
+</head>
+<body>
+    <div class="content">
+        <div class="right">
+            <div class="dummy-text left">
+                <p>Bienvenido de vuelta.</p>
+                <p>Te estábamos esperando.</p>
+            </div>
+            <form action="#">
+                <div class="form left">
+                    <p class="form-title">Ingresar</p>
+                    <div class="input">
+                        <label for="password">Dni</label>
+                        <input type="number" name="dni" id="dni" required>
+                    </div>
+                    
+                    <div class="input">
+                        <label for="confirm-password">Contraseña</label>
+                        <input type="password" name="passwor" id="passwor" required>
+                    </div>
+                </div>
+                <div class="left button"><button type="submit">Ingresar</button></div>
+            </form>
+            <div class="log-in left"><p>Eres nuevo?</p><a href="/sing-up.html">Crea una cuenta aquí</a></div>
+        </div>
+
+        <div class="picture">
+            <div class="logo">
+                <a href="index.html"><h1  class="volcano">GymApp</h1></a>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="/script/login.js"></script>
+</body>
+</html>

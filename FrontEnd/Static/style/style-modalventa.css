@@ -1,0 +1,137 @@
+/* style-modal-venta.css */
+
+/* overlay base (si ya tienes modal-overlay usado por agregar, mantenemos el mismo) */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.45);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9999;
+}
+
+/* contenedor de modal venta */
+.venta-modal {
+    width: 90%;
+    max-width: 1000px;
+    display: flex;
+    gap: 20px;
+    background: #fff;
+    border-radius: 12px;
+    padding: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.25);
+    font-family: "Poppins", sans-serif;
+}
+
+/* izquierda (form) y derecha (resumen) */
+.venta-left {
+    flex: 1.4;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.venta-right {
+    flex: 0.8;
+    background: #fafafa;
+    padding: 12px;
+    border-radius: 8px;
+    min-width: 220px;
+}
+
+/* línea de producto */
+.venta-line {
+    display: grid;
+    grid-template-columns: 1fr 80px 90px 80px;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 8px;
+    padding: 8px;
+    border-radius: 8px;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.venta-line select,
+.venta-line input {
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    font-size: 0.95rem;
+}
+
+.line-subtotal {
+    font-weight: 600;
+    text-align: right;
+}
+
+.btn-quitar {
+    background: transparent;
+    border: 1px solid #e74c3c;
+    color: #e74c3c;
+    padding: 6px 8px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* resumen */
+.res-item {
+    padding: 6px 0;
+    border-bottom: 1px dashed #eee;
+    font-size: 0.95rem;
+}
+
+.venta-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 12px;
+}
+
+.btn-primario {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 12px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-secundario {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+
+    background: #ff7b00;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(255, 123, 0, 0.35);
+}
+
+.btn-secundario:hover {
+    background: #ff6600;
+    box-shadow: 0 6px 18px rgba(255, 123, 0, 0.45);
+    transform: translateY(-2px);
+}
+
+.btn-secundario:active {
+    transform: translateY(1px);
+}
+
+/* Ícono dentro del botón */
+.btn-secundario i {
+    font-size: 20px;
+}
+
+/* adaptativo */
+@media (max-width: 800px) {
+    .venta-modal { flex-direction: column; }
+    .venta-line { grid-template-columns: 1fr 70px 80px; }
+}

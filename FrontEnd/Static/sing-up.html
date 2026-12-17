@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>New User</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/style-singup.css">
+    <link rel="icon" href="./resourses/logo.svg">
+
+</head>
+<body>
+    <div class="content">
+        <div class="picture">
+            <div class="logo">
+                <a href="index.html"><h1  class="volcano">GymApp</h1></a>
+            </div>
+        </div>
+        <div class="right">
+            <div class="dummy-text left">
+                <p>Al crearte una cuenta en nuestra App, podrás acceder a todo el cátalogo de gimansios registrados.</p>
+                <p>Registrate <em>ahora</em> para comenzar.</p>
+                <p class="remote-text">Tú <em>sabes</em> que lo quieres.</p>
+            </div>
+            <form action="#">
+                <div class="form left">
+                    <p class="form-title">Let's do this!</p>
+                    <div class="input">
+                        <label for="first-name">Nombre</label>
+                        <input type="text" name="first-name" id="first-name" required>
+                    </div>
+                    
+                    <div class="input">
+                        <label for="last-name">Apellido</label>
+                        <input type="text" name="last-name" id="last-name">
+                    </div>
+                    
+                    <div class="input">
+                        <label for="email">Email</label>
+                        <input type="email" name="email" id="email" required>
+                    </div>
+                    
+                    <div class="input">
+                        <label for="phone-number">Telefono</label>
+                        <input type="text" name="phone-number" id="phone-number" minlength="9" maxlength="9">
+                    </div>
+                    
+                    <div class="input">
+                        <label for="password">DNI</label>
+                        <input type="number" name="dni" id="dni" minlength="9" required>
+                    </div>
+                    
+                    <div class="input">
+                        <label for="confirm-password">Contraseña</label>
+                        <input type="password" name="password" id="password" required>
+                    </div>
+                </div>
+                <div class="left button"><button type="submit">Crear Cuenta</button></div>
+            </form>
+            <div class="log-in left"><p>Ya tienes una cuenta?</p><a href="/log-in.html">Ingresa</a></div>
+        </div>
+
+    </div>
+
+    <script src="/script/signup.js"></script>
+</body>
+</html>

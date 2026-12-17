@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing User</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style/style-landinguser.css">
+    <link rel="stylesheet" href="/style/normalize.css">
+    <link rel="stylesheet" href="/style/style-clientecard.css">
+    <link rel="stylesheet" href="/style/style-productocard.css">
+    <link rel="stylesheet" href="style/style-modalventa.css">
+    <link rel="stylesheet" href="/style/style-factura.css">
+    <link rel="stylesheet" href="/style/style-clases.css">
+
+    <link rel="icon" href="./resourses/logo.svg">
+
+</head>
+<body>
+
+    <nav>
+
+        <div id="landing-logo" class="logo" onclick="reload()"><h1>GymApp</h1></div>
+
+        <div class="contenedor">
+            <button data-section="clientes">Clientes</button>
+            <button data-section="productos">Productos</button>
+            <button data-section="facturas">Facturas</button>
+            <button data-section="clases">Clases</button>
+            <button onclick="ingreso()">Ingreso</button>
+            <button onclick="salir()">Salir</button>
+        </div>
+    </nav>
+    <main id="main-content">
+        <!-- Acá va a aparecer el contenido (suponiendo que hice bien el JS) -->
+    </main>
+
+    <script src="script/render-dashboard.js"></script>
+    <script src="/script/render-user.js"></script>
+    <script src="/script/render-productos.js"></script>
+    <script src="script/render-facturas.js"></script>
+    <script src="/script/render-clases.js"></script>
+    <script src="/script/salir.js"></script>
+</body>
+</html>

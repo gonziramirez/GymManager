@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Landing Cliente</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/style/style-landingcliente.css">
+
+    <link rel="icon" href="./resourses/logo.svg">
+</head>
+<body>
+
+    <nav>
+        <h1>GymApp</h1>
+        <button onclick="logout()">Salir</button>
+    </nav>
+
+    <div class="main-container">
+        <div id="datos-personales" class="card">
+            <h2>Mis Datos Personales</h2>
+            <div id="form-container">
+                <p>Cargando datos...</p>
+            </div>
+        </div>
+
+    <div id="mis-clases" class="card">
+        <div class="card-header">
+            <h2>Mis Clases</h2>
+        </div>
+        <div id="clases-container">
+            <p>Cargando tus clases...</p>
+        </div>
+    </div>
+    </div>
+
+    <script src="/script/render-cliente.js"></script>
+</body>
+</html>
