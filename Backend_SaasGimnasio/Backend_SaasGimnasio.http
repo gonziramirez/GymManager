@@ -1,0 +1,6 @@
+@Backend_SaasGimnasio_HostAddress = http://localhost:5004
+
+GET {{Backend_SaasGimnasio_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
